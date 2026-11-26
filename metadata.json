@@ -1,0 +1,6 @@
+{
+  "name": "Nuvora",
+  "description": "Aplicación Android nativa de gestión laboral y financiera para el cálculo y control de planillas de sueldos y salarios en Bolivia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

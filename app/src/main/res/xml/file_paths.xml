@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="nuvora_exports" path="exports/" />
+    <files-path name="nuvora_backups" path="backups/" />
+    <cache-path name="nuvora_cache" path="." />
+</paths>

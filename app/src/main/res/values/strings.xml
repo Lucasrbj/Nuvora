@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Nuvora</string>
+    <string name="brand_name_upper">NUVORA</string>
+    <string name="brand_descriptor">Gestión laboral y financiera</string>
+    <string name="brand_slogan">Números claros. Gestión segura.</string>
+    <string name="welcome_start">Comenzar</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_workers">Personal</string>
+    <string name="nav_payroll">Planillas</string>
+    <string name="nav_reports">Reportes</string>
+    <string name="cd_nuvora_logo">Logotipo Nuvora Balance</string>
+    <string name="cd_settings">Configuración del sistema</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_search">Buscar</string>
+    <string name="cd_add">Agregar</string>
+    <string name="cd_lock">Bloquear aplicación</string>
+</resources>

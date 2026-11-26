@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nuvora_primary">#17324D</color>
+    <color name="nuvora_secondary">#17877E</color>
+    <color name="nuvora_accent">#53B8C5</color>
+    <color name="nuvora_light_bg">#F4F7FA</color>
+    <color name="nuvora_dark_bg">#0D1724</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

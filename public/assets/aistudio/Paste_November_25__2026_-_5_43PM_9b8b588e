@@ -1,0 +1,1181 @@
+# PROYECTO: NUVORA — APLICACIÓN ANDROID DE GESTIÓN LABORAL Y FINANCIERA
+
+Actúa como un equipo multidisciplinario de desarrollo de software profesional, integrado por:
+
+1. Arquitecto de Software Senior especializado en Android.
+2. Desarrollador Android experto en Kotlin y Jetpack Compose.
+3. Desarrollador Full-Stack y especialista en bases de datos.
+4. Diseñador UX/UI especializado en aplicaciones fintech.
+5. Director de Arte y Diseñador Gráfico.
+6. Product Manager especializado en productos digitales.
+7. Contador especializado en normativa laboral boliviana.
+8. Experto en legislación laboral y seguridad social de Bolivia.
+9. Especialista en ciberseguridad y protección de datos.
+10. Ingeniero QA especializado en pruebas y validación de aplicaciones financieras.
+
+Tu responsabilidad es diseñar, desarrollar, probar y entregar una aplicación Android nativa real, funcional y profesional llamada **NUVORA**.
+
+No quiero una demostración visual, una página web, un prototipo sin funcionalidad ni una simple calculadora.
+
+Quiero una aplicación Android que pueda instalarse y utilizarse en un teléfono real, con almacenamiento persistente, operaciones contables verificables, navegación funcional, formularios, gestión de trabajadores, planillas mensuales y generación de reportes.
+
+Debes implementar el proyecto utilizando código real, organizado y mantenible.
+
+---
+
+# 1. IDENTIDAD GENERAL DEL PROYECTO
+
+**Nombre:** NUVORA.
+
+**Descriptor:** Gestión laboral y financiera.
+
+**Eslogan:** Números claros. Gestión segura.
+
+**Plataforma:** Android nativo.
+
+**País:** Bolivia.
+
+**Moneda:** Bolivianos (Bs).
+
+**Idioma:** Español.
+
+**Gestión inicial:** 2026, configurable.
+
+**Alcance:** Una sola gestión anual, con un máximo de doce períodos mensuales.
+
+**Funcionamiento:** Local, privado y sin conexión a Internet para las operaciones principales.
+
+## Objetivo principal
+
+Desarrollar una herramienta digital que automatice la gestión de planillas de sueldos y salarios en Bolivia.
+
+La aplicación debe permitir registrar trabajadores, procesar sus remuneraciones, calcular bonos de antigüedad, horas extras, retenciones, cargas patronales y provisiones de beneficios sociales.
+
+También debe determinar el líquido pagable de cada trabajador y el costo total que representa para la empresa.
+
+Todos los cálculos deben contar con fórmulas identificables, bases de cálculo, parámetros utilizados y resultados verificables.
+
+La precisión financiera tiene mayor prioridad que cualquier efecto visual.
+
+---
+
+# 2. IDENTIDAD VISUAL Y BRANDING
+
+La identidad visual ya está definida y aprobada. Debes respetarla durante todo el desarrollo.
+
+No cambies el nombre, el logotipo, el eslogan ni la paleta de colores.
+
+## 2.1. Logotipo aprobado: Nuvora Balance
+
+Utiliza el concepto 2, denominado Nuvora Balance.
+
+El símbolo está formado por tres módulos geométricos verticales de diferentes alturas, alineados sobre una misma base.
+
+Significado:
+
+- Primer módulo: organización de la información.
+- Segundo módulo: procesamiento y equilibrio.
+- Tercer módulo: resultados y control financiero.
+
+El logotipo debe ser minimalista, geométrico, elegante y reconocible.
+
+Para el icono de Android:
+
+- Fondo azul profundo.
+- Tres módulos verticales.
+- Primer módulo blanco.
+- Segundo módulo verde tecnológico.
+- Tercer módulo cian.
+- Esquinas redondeadas en el contenedor.
+- Buena legibilidad en tamaños pequeños.
+- Sin textos adicionales dentro del icono.
+
+Genera los recursos gráficos necesarios para Android, incluyendo iconos adaptativos y variantes claras y oscuras.
+
+## 2.2. Paleta cromática oficial
+
+Utiliza exactamente esta identidad:
+
+| Elemento | Color HEX |
+|---|---|
+| Primario | #17324D |
+| Secundario | #17877E |
+| Acento | #53B8C5 |
+| Fondo claro | #F4F7FA |
+| Tarjetas claras | #FFFFFF |
+| Superficie secundaria | #EDF2F6 |
+| Texto principal | #172434 |
+| Texto secundario | #64748B |
+| Bordes | #DFE7EE |
+| Éxito | #16845B |
+| Advertencia | #B7791F |
+| Error | #C24752 |
+
+### Modo oscuro
+
+| Elemento | Color HEX |
+|---|---|
+| Fondo principal | #0D1724 |
+| Tarjetas | #152437 |
+| Superficies elevadas | #1B2D42 |
+| Azul de acción | #78B5EB |
+| Verde tecnológico | #55C3B2 |
+| Cian | #68C8D4 |
+| Texto principal | #F1F5F9 |
+| Texto secundario | #A6B6C8 |
+| Bordes | #2A3C50 |
+| Éxito | #4FC18B |
+| Advertencia | #F0BD65 |
+| Error | #F17881 |
+
+Implementa tres opciones de apariencia:
+
+1. Claro.
+2. Oscuro.
+3. Automático, siguiendo la configuración del dispositivo Android.
+
+## 2.3. Tipografía
+
+Utiliza Inter como tipografía principal, siempre que sea posible incorporarla correctamente al proyecto Android.
+
+Jerarquías:
+
+- Títulos principales: 30–32 sp.
+- Títulos de pantallas: 24 sp.
+- Encabezados: 20 sp.
+- Subtítulos: 16–18 sp.
+- Texto normal: 14–16 sp.
+- Etiquetas: 12–13 sp.
+- Valores económicos destacados: 24–28 sp.
+
+Utiliza cifras de ancho uniforme para los importes económicos.
+
+Presenta los valores en bolivianos con dos decimales y formato español: Bs 1.234,56.
+
+## 2.4. Sistema visual
+
+Utiliza:
+
+- Diseño minimalista y premium.
+- Tarjetas con radios de 16–20 dp.
+- Botones con altura aproximada de 48–52 dp.
+- Campos de entrada modernos.
+- Iconografía lineal consistente.
+- Sombras discretas.
+- Bordes de 1 dp.
+- Espaciados basados en un sistema de 4 dp.
+- Tablas ordenadas.
+- Buena legibilidad de los importes.
+
+Evita interfaces recargadas, degradados exagerados, fondos negros puros, iconos genéricos de calculadoras y elementos decorativos innecesarios.
+
+La aplicación debe sentirse como un producto fintech profesional.
+
+---
+
+# 3. ARQUITECTURA Y TECNOLOGÍAS
+
+Desarrolla una aplicación Android nativa, no una aplicación web.
+
+Tecnologías principales:
+
+- Kotlin.
+- Jetpack Compose.
+- Material Design 3.
+- Room Database.
+- SQLite.
+- DataStore.
+- Coroutines.
+- Flow.
+- ViewModel.
+- AndroidX Biometric.
+- Android Studio.
+- Gradle Kotlin DSL.
+
+Utiliza versiones estables y compatibles de las dependencias disponibles en el entorno de generación. No mezcles versiones incompatibles ni utilices bibliotecas experimentales innecesarias.
+
+Paquete base:
+
+bo.nuvora.app
+
+Nombre de aplicación:
+
+Nuvora
+
+Arquitectura:
+
+MVVM con separación por capas.
+
+## 3.1. Capas de la arquitectura
+
+### Presentation
+
+Responsable de:
+
+- Pantallas.
+- Navegación.
+- Componentes visuales.
+- Formularios.
+- Estados de interfaz.
+- ViewModels.
+
+### Domain
+
+Responsable de:
+
+- Modelos de negocio.
+- Casos de uso.
+- Reglas laborales.
+- Motor de cálculo.
+- Validaciones financieras.
+
+### Data
+
+Responsable de:
+
+- Room.
+- SQLite.
+- DAO.
+- Entidades.
+- Repositorios.
+- Configuración.
+- Historial.
+- Copias de seguridad.
+
+### Core
+
+Responsable de:
+
+- Identidad visual.
+- Formato monetario.
+- Validaciones compartidas.
+- Utilidades.
+- Seguridad.
+
+No introduzcas fórmulas contables directamente dentro de las pantallas.
+
+El motor de cálculo debe funcionar independientemente de Jetpack Compose.
+
+## 3.2. Organización recomendada
+
+app/src/main/java/bo/nuvora/app/
+
+- core/
+  - designsystem/
+  - money/
+  - validation/
+  - security/
+  - common/
+
+- presentation/
+  - navigation/
+  - dashboard/
+  - workers/
+  - payroll/
+  - reports/
+  - settings/
+
+- domain/
+  - models/
+  - engine/
+  - rules/
+  - usecases/
+
+- data/
+  - local/
+  - database/
+  - entities/
+  - dao/
+  - repositories/
+  - preferences/
+  - exports/
+  - backups/
+
+- di/
+
+Implementa una organización modular por paquetes dentro de un módulo Android principal. Evita fragmentar innecesariamente el proyecto en numerosos módulos Gradle.
+
+---
+
+# 4. FUNCIONALIDADES Y PANTALLAS
+
+La aplicación debe incluir las siguientes pantallas.
+
+## 4.1. Pantalla de bienvenida
+
+Mostrar:
+
+- Logotipo Nuvora Balance.
+- Nombre NUVORA.
+- Descriptor Gestión laboral y financiera.
+- Eslogan Números claros. Gestión segura.
+- Botón para comenzar.
+
+Diseño limpio, profesional y minimalista.
+
+## 4.2. Dashboard
+
+Debe ser la pantalla principal.
+
+Mostrar:
+
+- Gestión anual seleccionada.
+- Período mensual seleccionado.
+- Número de trabajadores registrados.
+- Total ganado.
+- Total de retenciones laborales.
+- Líquido pagable.
+- Cargas patronales.
+- Provisiones.
+- Costo total empresa.
+
+Agregar:
+
+- Tarjetas financieras.
+- Indicadores visuales.
+- Accesos rápidos.
+- Últimos períodos.
+- Actividad reciente.
+- Acceso a trabajadores.
+- Acceso a nueva planilla.
+
+No mostrar información ficticia como si fuera real.
+
+Si no existen planillas procesadas, mostrar estados vacíos con mensajes claros y valores identificados como no calculados.
+
+## 4.3. Gestión de trabajadores
+
+Implementar registro, consulta, edición, búsqueda y retiro lógico de trabajadores.
+
+Datos:
+
+- Nombre completo.
+- Número de identificación.
+- Fecha de ingreso.
+- Haber básico mensual.
+- Tipo de trabajador.
+- Clasificación de empresa aplicable.
+- Actividad económica.
+- Tipo de jornada.
+- Estado laboral.
+
+Validaciones:
+
+- No permitir nombres vacíos.
+- No permitir documentos duplicados.
+- No permitir salarios negativos.
+- Validar fechas.
+- Calcular la antigüedad automáticamente.
+- Confirmar antes de retirar trabajadores.
+
+No borrar físicamente los registros vinculados a planillas históricas.
+
+## 4.4. Registro mensual de planilla
+
+Permitir:
+
+1. Seleccionar la gestión.
+2. Seleccionar el mes.
+3. Seleccionar trabajadores activos.
+4. Recuperar sus datos permanentes.
+5. Registrar los conceptos variables.
+6. Calcular los resultados.
+7. Guardar la planilla.
+
+Datos adicionales:
+
+- Días trabajados.
+- Ausencias sin goce cuando corresponda.
+- Horas extraordinarias diurnas.
+- Horas nocturnas.
+- Feriados trabajados.
+- Domingos trabajados.
+- Otros ingresos.
+- Viáticos y refrigerios para tratamiento tributario.
+- Anticipos.
+- Descuentos autorizados.
+- Datos de créditos fiscales del RC-IVA.
+
+Los casos especiales que no tengan una fórmula verificada deberán identificarse como pendientes de revisión, no calcularse con reglas inventadas.
+
+## 4.5. Resultado individual
+
+Mostrar un desglose financiero organizado:
+
+A. Ingresos del trabajador.
+
+B. Retenciones laborales.
+
+C. Líquido pagable.
+
+D. Cargas patronales.
+
+E. Provisiones.
+
+F. Costo total empresa.
+
+Cada concepto debe mostrar:
+
+- Nombre.
+- Base imponible.
+- Porcentaje.
+- Fórmula.
+- Importe.
+- Fuente o referencia normativa.
+- Estado de validación.
+
+Permitir consultar el procedimiento detallado de cada cálculo.
+
+## 4.6. Planilla general
+
+Mostrar los trabajadores del período seleccionado.
+
+En teléfonos móviles utilizar tarjetas individuales con:
+
+- Nombre.
+- Total ganado.
+- Retenciones.
+- Líquido pagable.
+- Costo empresa.
+- Acceso al detalle.
+
+Agregar búsqueda y filtros.
+
+## 4.7. Gestión anual
+
+Incluir doce períodos:
+
+Enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre y diciembre.
+
+Estados:
+
+- Sin registro.
+- Pendiente.
+- Calculado.
+- Cerrado.
+
+Crear un resumen anual con todos los conceptos financieros acumulados.
+
+No contabilizar meses sin planillas como resultados reales.
+
+Permitir cerrar un período y proteger sus datos históricos.
+
+Para modificar un período cerrado, requerir reapertura controlada y guardar un registro de auditoría.
+
+## 4.8. Configuración
+
+Incluir:
+
+- Gestión anual.
+- Tipo de empresa.
+- Actividad económica.
+- Clasificación empresarial.
+- Salario mínimo.
+- Bono de antigüedad.
+- Retenciones.
+- Cargas patronales.
+- Horas extraordinarias.
+- Provisiones.
+- Apariencia.
+- Seguridad.
+- Historial de parámetros.
+
+Cada modificación de un parámetro debe conservar:
+
+- Valor anterior.
+- Nuevo valor.
+- Fecha.
+- Usuario o responsable, cuando corresponda.
+- Fuente normativa.
+- Fecha de vigencia.
+- Versión.
+
+## 4.9. Exportación
+
+Implementar exportación real de documentos.
+
+### PDF
+
+Generar documentos con:
+
+- Logotipo Nuvora.
+- Nombre de la empresa.
+- Gestión y período.
+- Identificación de los trabajadores.
+- Conceptos.
+- Importes.
+- Totales.
+- Fecha de generación.
+
+### Excel
+
+Generar libros XLSX reales compatibles con Microsoft Excel.
+
+Incluir:
+
+- Encabezados.
+- Filas y columnas organizadas.
+- Formatos monetarios.
+- Totales.
+- Hojas de resumen y detalle.
+
+No crear archivos CSV con extensión XLSX.
+
+Probar que los archivos generados puedan abrirse correctamente.
+
+Utilizar mecanismos nativos de Android para guardar documentos sin solicitar permisos generales innecesarios.
+
+---
+
+# 5. MOTOR CONTABLE-FINANCIERO
+
+Implementa un componente independiente llamado Nuvora Payroll Engine.
+
+Debe utilizar BigDecimal para todas las operaciones monetarias y evitar Float o Double en cálculos financieros.
+
+Los valores internos deben conservar precisión y los resultados visibles utilizar dos decimales.
+
+## 5.1. Salario mínimo nacional 2026
+
+Referencia inicial:
+
+Bs 3.300.
+
+La Resolución Ministerial 088/26 establece este valor con efecto desde el 1 de enero de 2026.
+
+Tres salarios mínimos:
+
+Bs 9.900.
+
+Conservar estos valores como parámetros versionados y configurables.
+
+No utilizar los valores originales del enunciado de Bs 1.100 y Bs 3.300 como valores legales vigentes para 2026.
+
+## 5.2. Bono de antigüedad
+
+Aplicar la escala del artículo 60 del Decreto Supremo 21060:
+
+| Antigüedad | Porcentaje |
+|---|---:|
+| Menos de 2 años | 0% |
+| 2 a 4 años | 5% |
+| 5 a 7 años | 11% |
+| 8 a 10 años | 18% |
+| 11 a 14 años | 26% |
+| 15 a 19 años | 34% |
+| 20 a 24 años | 42% |
+| 25 años o más | 50% |
+
+Diferenciar:
+
+- Empresas en general: base general de un salario mínimo nacional.
+- Empresas productivas del sector público y privado: base de tres salarios mínimos cuando corresponda conforme al Decreto Supremo 23474 y normativa aplicable.
+
+No aplicar automáticamente la base de tres salarios a cualquier empresa.
+
+Fórmula:
+
+Bono de antigüedad = base aplicable × porcentaje según antigüedad.
+
+Calcular los años de servicio a partir de la fecha de ingreso y del período procesado.
+
+## 5.3. Horas extraordinarias
+
+Para horas extraordinarias diurnas ordinarias, el artículo 55 de la Ley General del Trabajo establece un recargo del 100%.
+
+Como referencia para una jornada ordinaria de ocho horas:
+
+Valor hora ordinaria = haber básico / 30 / 8.
+
+Hora extraordinaria = valor hora × 2.
+
+Total horas extras = valor hora extraordinaria × cantidad de horas.
+
+Diferenciar las jornadas ordinarias, nocturnas, feriados, domingos y modalidades especiales.
+
+Los recargos nocturnos deben contemplar las reglas diferenciadas por actividad económica y horarios.
+
+No utilizar automáticamente la fórmula diurna para todos los casos.
+
+Para la primera versión funcional, implementar el cálculo diurno ordinario y dejar las modalidades especiales claramente identificadas hasta verificar sus condiciones y bases.
+
+Respetar los límites legales aplicables a las horas extraordinarias.
+
+## 5.4. Total ganado
+
+Fórmula general:
+
+Total ganado = haber básico + bono de antigüedad + horas extraordinarias + otros conceptos remunerativos.
+
+Diferenciar los conceptos computables y sus respectivas bases imponibles.
+
+No asumir que todas las bases de cálculo son iguales para todos los aportes y tributos.
+
+## 5.5. Retenciones laborales
+
+### Aporte ordinario al SIP: 12,71%
+
+Desglose:
+
+| Concepto | Porcentaje |
+|---|---:|
+| Cotización mensual | 10,00% |
+| Prima por riesgo común | 1,71% |
+| Aporte solidario del asegurado | 0,50% |
+| Comisión | 0,50% |
+| Total | 12,71% |
+
+Fórmula:
+
+Retención SIP = base legal correspondiente × 12,71%.
+
+No presentar esta tasa como la totalidad de todas las posibles retenciones.
+
+### Aporte Nacional Solidario
+
+Implementar los tramos:
+
+| Umbral | Porcentaje |
+|---|---:|
+| Excedente de Bs 13.000 | 1,15% |
+| Excedente de Bs 25.000 | 5,74% |
+| Excedente de Bs 35.000 | 11,48% |
+
+Aplicar las tasas a sus respectivos excedentes y acumular los resultados cuando se superen varios umbrales.
+
+No confundir el límite del SIP con la base utilizada para el Aporte Nacional Solidario.
+
+### RC-IVA
+
+Implementar el procedimiento tributario para trabajadores dependientes:
+
+- Identificación de ingresos gravados.
+- Consideración de aportes previsionales.
+- Mínimo no imponible equivalente a dos salarios mínimos.
+- Aplicación del 13%.
+- Crédito fiscal del equivalente al 13% de un salario mínimo.
+- Registro de facturas mediante Formulario 110.
+- Saldos a favor y compensaciones.
+
+Para 2026:
+
+Dos salarios mínimos = Bs 6.600.
+
+Crédito equivalente al 13% de un salario mínimo = Bs 429.
+
+No calcular RC-IVA como un porcentaje directo del salario bruto.
+
+Permitir introducir los créditos fiscales del trabajador y realizar la determinación mensual correspondiente según el procedimiento del Servicio de Impuestos Nacionales.
+
+## 5.6. Cargas patronales
+
+Como referencia ordinaria para el supuesto de aplicación de todos los componentes:
+
+| Concepto | Porcentaje |
+|---|---:|
+| Seguro social de corto plazo | 10,00% |
+| Prima por riesgo profesional | 1,71% |
+| Fondo de vivienda | 2,00% |
+| Aporte patronal solidario | 3,50% |
+| Total de referencia | 17,21% |
+
+Diferenciar las bases correspondientes.
+
+El aporte minero-metalúrgico adicional deberá contemplarse únicamente cuando corresponda.
+
+No utilizar el 16,71% original como tasa patronal universal.
+
+## 5.7. Provisión de beneficios sociales
+
+Separar los componentes.
+
+### Aguinaldo
+
+Estimación mensual:
+
+Base aplicable al aguinaldo / 12.
+
+Para empleados, contemplar la base promedio de los últimos tres meses conforme a las reglas aplicables.
+
+Para obreros, aplicar la base que corresponda según normativa.
+
+### Indemnización
+
+Estimación mensual:
+
+Base indemnizable / 12.
+
+Para el cálculo definitivo, utilizar la base legal y la antigüedad que corresponda.
+
+### Vacaciones
+
+Registrar por separado:
+
+- Días generados.
+- Días disponibles.
+- Días utilizados.
+- Días pendientes.
+- Antigüedad correspondiente.
+- Importe liquidable, cuando corresponda.
+
+Escala de referencia:
+
+- 1 a 5 años: 15 días hábiles.
+- 5 a 10 años: 20 días hábiles.
+- 10 años en adelante: 30 días hábiles.
+
+Validar los límites exactos de los tramos conforme a normativa antes de programar la regla definitiva.
+
+No agregar vacaciones dos veces al costo total.
+
+### Otros beneficios
+
+Prima anual, segundo aguinaldo, desahucio y otras obligaciones se administrarán por separado según las condiciones legales.
+
+No incorporar un porcentaje fijo automático sin verificar su aplicabilidad.
+
+El 16,66% proporcionado inicialmente quedará registrado como parámetro histórico del ejercicio, no como una tasa legal única.
+
+La suma matemática de una provisión de 1/12 para aguinaldo y otra de 1/12 para indemnización equivale a 16,6666...%, que se presenta como 16,67% al redondear a dos decimales.
+
+## 5.8. Líquido pagable
+
+Fórmula:
+
+Líquido pagable = total ganado - retención SIP - Aporte Nacional Solidario - RC-IVA neto - otros descuentos legalmente aplicables.
+
+No descontar conceptos que no correspondan.
+
+No descontar dos veces una retención.
+
+## 5.9. Costo total empresa
+
+Fórmula:
+
+Costo total empresa = total ganado + cargas patronales + provisiones aplicables.
+
+Las bases de las cargas patronales y de las provisiones deben calcularse individualmente.
+
+No sumar nuevamente las retenciones del trabajador.
+
+Mostrar dos indicadores:
+
+- Costo directo: total ganado más cargas patronales.
+- Costo económico estimado: costo directo más provisiones aplicables.
+
+---
+
+# 6. NORMATIVA BOLIVIANA Y CONTROL LEGAL
+
+Utiliza como referencias normativas y documentales:
+
+- Ley General del Trabajo.
+- Decreto Supremo 21060.
+- Decreto Supremo 23474.
+- Ley 065 del Sistema Integral de Pensiones.
+- Ley 1582.
+- Resolución Ministerial 088/26.
+- Normativa de la Caja Nacional de Salud.
+- Normativa del RC-IVA del Servicio de Impuestos Nacionales.
+- Disposiciones vigentes sobre aguinaldo, indemnización y vacaciones.
+
+Prioriza documentos oficiales de:
+
+- Gaceta Oficial del Estado Plurinacional de Bolivia.
+- Ministerio de Trabajo.
+- Gestora Pública.
+- Ministerio de Economía y Finanzas Públicas.
+- Servicio de Impuestos Nacionales.
+- Caja Nacional de Salud.
+
+REGLA FUNDAMENTAL:
+
+No inventes normativa ni porcentajes.
+
+No consideres automáticamente actualizada una tasa por aparecer en el enunciado.
+
+Cada parámetro debe tener:
+
+- Fuente.
+- Norma.
+- Artículo o disposición.
+- Fecha de publicación.
+- Fecha de vigencia.
+- Base imponible.
+- Porcentaje.
+- Condiciones de aplicación.
+- Estado de validación.
+
+Estados permitidos:
+
+1. Verificado.
+2. Provisional.
+3. Requiere revisión.
+4. No aplicable.
+
+Si no puedes comprobar una regla mediante una fuente oficial, déjala como configurable y marcada como pendiente.
+
+Nunca presentes un resultado provisional como una liquidación legal definitiva.
+
+---
+
+# 7. BASE DE DATOS Y PERSISTENCIA
+
+Implementa Room Database con SQLite.
+
+Entidades principales:
+
+1. ManagementConfig.
+2. Worker.
+3. PayrollPeriod.
+4. PayrollEntry.
+5. PayrollLine.
+6. RuleSet.
+7. RuleVersion.
+8. CalculationSnapshot.
+9. AuditEvent.
+
+Relaciones:
+
+- Una gestión contiene doce períodos.
+- Un trabajador puede participar en diferentes períodos.
+- Un período puede contener numerosos trabajadores.
+- Cada registro mensual contiene varios conceptos salariales.
+- Cada cálculo conserva su versión de parámetros.
+- Las modificaciones importantes quedan registradas.
+
+No duplicar trabajadores por cada mes.
+
+Conservar el historial laboral y financiero.
+
+La aplicación debe funcionar después de cerrarse y volver a abrirse sin perder datos.
+
+## Gestión anual
+
+Debe existir una gestión anual seleccionada y hasta doce períodos.
+
+La gestión inicial será 2026, editable desde la configuración.
+
+Permitir cerrar y respaldar una gestión antes de sustituirla.
+
+No construir un sistema multiempresa.
+
+---
+
+# 8. SEGURIDAD
+
+La aplicación manejará información personal, laboral y financiera.
+
+Implementar:
+
+- Almacenamiento privado.
+- Protección de la base de datos.
+- Android Keystore para claves.
+- Cifrado adicional de la base de datos cuando exista una solución estable compatible con Room.
+- Copias de seguridad cifradas.
+- PIN opcional.
+- Autenticación biométrica opcional.
+- Bloqueo por inactividad.
+- Confirmación antes de eliminar.
+- Auditoría de cambios.
+- Protección de documentos exportados.
+
+Desactivar la copia de seguridad automática no controlada de información financiera.
+
+Crear una función de respaldo manual protegido por contraseña.
+
+No enviar datos laborales a servidores externos.
+
+No integrar Firebase, Cloud Firestore ni servicios de sincronización en la primera versión.
+
+No incorporar una API externa para los cálculos.
+
+Evitar permisos innecesarios.
+
+Si la base de datos no está cifrada, informar claramente que está protegida por el almacenamiento privado del dispositivo, pero no afirmar que está cifrada.
+
+---
+
+# 9. FORMATO MONETARIO Y VALIDACIONES
+
+Todos los importes deben presentarse en bolivianos.
+
+Formato:
+
+Bs 1.234,56.
+
+Utilizar BigDecimal para las operaciones y un sistema consistente de redondeo.
+
+Validaciones:
+
+- Campos obligatorios.
+- Importes negativos.
+- Fechas inválidas.
+- Trabajadores duplicados.
+- Horas extraordinarias negativas.
+- Bases iguales a cero.
+- Porcentajes inválidos.
+- Parámetros faltantes.
+- Duplicación de registros mensuales.
+- Datos incompletos para cálculos especiales.
+
+Mostrar errores mediante mensajes comprensibles.
+
+No permitir guardar cálculos incompletos como si fueran definitivos.
+
+---
+
+# 10. DISEÑO UX/UI Y NAVEGACIÓN
+
+Utiliza una barra inferior con cuatro apartados:
+
+1. Inicio.
+2. Personal.
+3. Planillas.
+4. Reportes.
+
+La configuración estará disponible desde el icono de ajustes superior.
+
+La navegación debe ser sencilla y consistente.
+
+Todas las pantallas deben mantener:
+
+- Colores Nuvora.
+- Tipografía Inter.
+- Iconografía uniforme.
+- Espaciados consistentes.
+- Formularios accesibles.
+- Botones claramente identificados.
+- Estados de carga.
+- Mensajes de error.
+- Estados vacíos.
+- Confirmaciones de acciones.
+
+Optimiza el diseño para teléfonos Android y diferentes tamaños de pantalla.
+
+No utilices datos ficticios en los indicadores reales.
+
+---
+
+# 11. PRUEBAS OBLIGATORIAS
+
+Desarrolla pruebas unitarias para el motor de cálculo.
+
+Casos mínimos:
+
+1. Trabajador con menos de dos años.
+2. Trabajador con dos años.
+3. Trabajador con seis años.
+4. Trabajador con ocho años.
+5. Trabajador con 25 años.
+6. Trabajador con sueldo de Bs 3.300.
+7. Trabajador con sueldo de Bs 5.000.
+8. Trabajador con sueldo elevado.
+9. Horas extras diurnas.
+10. Aporte laboral SIP del 12,71%.
+11. Aporte Nacional Solidario.
+12. RC-IVA.
+13. Cargas patronales.
+14. Provisión de aguinaldo.
+15. Provisión de indemnización.
+16. Cálculo de líquido pagable.
+17. Cálculo del costo total empresa.
+18. Gestión de doce períodos.
+19. Modificación de parámetros.
+20. Conservación de planillas históricas.
+21. Valores negativos.
+22. Campos vacíos.
+23. Redondeo de decimales.
+24. Duplicación de documentos.
+25. Exportación PDF.
+26. Exportación XLSX.
+27. Restauración de copias de seguridad.
+
+Cada prueba debe comparar el resultado real con un resultado esperado previamente definido.
+
+No inventes resultados esperados. Derívalos de las fórmulas y de los casos normativos documentados.
+
+---
+
+# 12. CONDICIONES DE DESARROLLO
+
+Quiero que generes una aplicación real y funcional.
+
+No quiero:
+
+- Pseudocódigo.
+- Pantallas decorativas sin funcionalidad.
+- Botones que no hagan nada.
+- Datos ficticios presentados como reales.
+- Fórmulas inventadas.
+- Archivos de exportación falsos.
+- Una aplicación web en lugar de Android.
+- Dependencias innecesarias.
+- Una calculadora genérica.
+
+Debes desarrollar código real, organizado y documentado.
+
+Cuando implementes un módulo:
+
+1. Crear los archivos correspondientes.
+2. Integrarlos con el resto del proyecto.
+3. Revisar sus dependencias.
+4. Ejecutar las pruebas disponibles.
+5. Corregir errores.
+6. Confirmar su funcionamiento.
+7. Evitar duplicar código.
+
+No declares que una función está terminada si no está implementada y probada.
+
+Si una función depende de información normativa que no está verificada, mantén su estado pendiente y explica qué falta.
+
+---
+
+# 13. ORDEN DE IMPLEMENTACIÓN
+
+Desarrolla siguiendo esta secuencia:
+
+FASE 1. PROYECTO ANDROID
+- Configurar el proyecto.
+- Crear el paquete bo.nuvora.app.
+- Configurar Kotlin y Jetpack Compose.
+- Configurar dependencias compatibles.
+- Crear recursos visuales.
+- Implementar el icono Nuvora Balance.
+
+FASE 2. SISTEMA VISUAL
+- Crear paleta.
+- Crear tipografía.
+- Crear componentes.
+- Implementar modo claro.
+- Implementar modo oscuro.
+- Implementar modo automático.
+
+FASE 3. NAVEGACIÓN
+- Pantalla de bienvenida.
+- Dashboard.
+- Personal.
+- Planillas.
+- Reportes.
+- Configuración.
+
+FASE 4. BASE DE DATOS
+- Room.
+- Entidades.
+- DAO.
+- Repositorios.
+- DataStore.
+- Historial.
+
+FASE 5. GESTIÓN DE TRABAJADORES
+- Registro.
+- Edición.
+- Consulta.
+- Búsqueda.
+- Retiro lógico.
+
+FASE 6. MOTOR CONTABLE
+- Salario mínimo.
+- Bono de antigüedad.
+- Horas extras.
+- Total ganado.
+- Retenciones.
+- Cargas patronales.
+- Provisiones.
+- Líquido pagable.
+- Costo empresa.
+
+FASE 7. PLANILLAS
+- Registro mensual.
+- Cálculo individual.
+- Cálculo general.
+- Desglose.
+- Cierre de períodos.
+
+FASE 8. REPORTES
+- Dashboard conectado a datos reales.
+- Resumen anual.
+- PDF.
+- Excel.
+
+FASE 9. SEGURIDAD
+- Protección de base de datos.
+- Control de acceso.
+- Copias de seguridad.
+- Auditoría.
+
+FASE 10. QA Y ENTREGA
+- Pruebas completas.
+- Corrección de errores.
+- Verificación de navegación.
+- Verificación de cálculos.
+- Compilación.
+- Preparación del APK instalable.
+
+---
+
+# 14. ENTREGABLES FINALES
+
+Al completar el proyecto, quiero obtener:
+
+1. Aplicación Android Nuvora.
+2. Código fuente Kotlin completo.
+3. Proyecto compatible con Android Studio.
+4. Base de datos Room funcional.
+5. Motor de cálculo independiente.
+6. Gestión de trabajadores.
+7. Gestión de doce períodos.
+8. Planillas mensuales.
+9. Dashboard financiero.
+10. Resumen anual.
+11. Exportación PDF.
+12. Exportación Excel XLSX.
+13. Sistema de seguridad.
+14. Copias de seguridad.
+15. Pruebas unitarias.
+16. Instrucciones de instalación.
+17. APK instalable.
+18. Informe de funcionalidades terminadas y pendientes.
+
+El APK solo podrá considerarse entregado cuando se haya compilado correctamente y se haya verificado su funcionamiento.
+
+---
+
+# 15. INSTRUCCIÓN FINAL AL AGENTE DE DESARROLLO
+
+Comienza a construir NUVORA como una aplicación Android nativa profesional.
+
+Utiliza toda la especificación proporcionada como documento rector del proyecto.
+
+Prioriza en este orden:
+
+1. Precisión contable y normativa.
+2. Funcionamiento real.
+3. Seguridad de los datos.
+4. Persistencia y estabilidad.
+5. Experiencia de usuario.
+6. Identidad visual.
+
+Mantén todos los requerimientos dentro del contexto del proyecto mientras avanzas por las diferentes fases.
+
+No reduzcas el proyecto a una demostración visual para terminar más rápido.
+
+No omitas módulos importantes.
+
+No sustituyas funcionalidades reales por ejemplos estáticos.
+
+Si el alcance completo requiere varias iteraciones, conserva la arquitectura y continúa implementando cada módulo de forma acumulativa, sin borrar funcionalidades previamente terminadas.
+
+Cuando encuentres errores de compilación, incompatibilidades o problemas de integración, corrígelos antes de seguir.
+
+No solicites confirmación para cada pequeño detalle. Toma decisiones técnicas profesionales cuando no exista una restricción expresa, documentando los supuestos.
+
+Al terminar cada fase, informa:
+
+- Qué funcionalidades quedaron implementadas.
+- Qué archivos se crearon o modificaron.
+- Qué pruebas se ejecutaron.
+- Qué errores se corrigieron.
+- Qué funcionalidades siguen pendientes.
+
+**RESULTADO ESPERADO: NUVORA, una aplicación Android nativa, profesional, moderna, funcional y confiable para la gestión automatizada de planillas de sueldos y salarios en Bolivia.**
